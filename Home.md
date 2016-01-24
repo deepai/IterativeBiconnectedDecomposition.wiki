@@ -48,3 +48,21 @@ Following is the Structure of the project.
 * │   └── Makefile
 * ├── README.md
 
+
+Description of some important files.
+
+1. include/CsrGraph.h
+   This file contains the graph representation in the Compressed Sparse Row format.
+2. include/FileReader.h
+   This file contains the class that handles input from a matrix-market format.This class is an added     abstraction over the mmio files.
+3. incldue/FileWriter.h
+   This file contains the class that handles output to a matrix-market format.This class is an added     abstraction over the mmio files.
+4. include/Files.h
+   This file contains a method that returns the names of all files in a directory.
+5. include/mmio.cpp include/mmio.h
+   This file contains the bare-bones matrix-market file handling logic.
+6. include/HostTimer.cpp
+   This file is used for obtaining the timing information in any cpu based program.
+7. include/gputimer.h
+   This file contains method for collecting timing information for gpu programs.
+
