@@ -49,7 +49,9 @@ Following is the Structure of the project.
 * ├── README.md
 
 
-Description of some important files.
+### Description of some important files.
+
+**Subdirectory: include**
 
 1. include/CsrGraph.h
    This file contains the graph representation in the Compressed Sparse Row format.
