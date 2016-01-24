@@ -57,7 +57,7 @@ Following is the Structure of the project.
    This file contains the graph representation in the Compressed Sparse Row format.
 2. include/FileReader.h
    This file contains the class that handles input from a matrix-market format.This class is an added     abstraction over the mmio files.
-3. incldue/FileWriter.h
+3. include/FileWriter.h
    This file contains the class that handles output to a matrix-market format.This class is an added     abstraction over the mmio files.
 4. include/Files.h
    This file contains a method that returns the names of all files in a directory.
