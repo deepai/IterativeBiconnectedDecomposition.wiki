@@ -72,7 +72,7 @@ Following is the Structure of the project.
 **Subdirectory: Community_Degeneracy**
 
 1. Community_Degeneracy/Community_Degeneracy.cpp
-  This file is used to obtain the Community Degeneracy value of a graph. For further information about Community   Degeneracy refer to http://download.springer.com/static/pdf/73/art%253A10.1007%252Fs11590-013-0698-2.pdf?originUrl=http%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs11590-013-0698-2&token2=exp=1453615418~acl=%2Fstatic%2Fpdf%2F73%2Fart%25253A10.1007%25252Fs11590-013-0698-2.pdf%3ForiginUrl%3Dhttp%253A%252F%252Flink.springer.com%252Farticle%252F10.1007%252Fs11590-013-0698-2*~hmac=325903b1ef5675a55b0bed606feeec47a81e7db326e93101a8f3a07a5013259f
+  This file is used to obtain the Community Degeneracy value of a graph. For further information about Community   Degeneracy refer [Paper](http://download.springer.com/static/pdf/73/art%253A10.1007%252Fs11590-013-0698-2.pdf?originUrl=http%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs11590-013-0698-2&token2=exp=1453615418~acl=%2Fstatic%2Fpdf%2F73%2Fart%25253A10.1007%25252Fs11590-013-0698-2.pdf%3ForiginUrl%3Dhttp%253A%252F%252Flink.springer.com%252Farticle%252F10.1007%252Fs11590-013-0698-2*~hmac=325903b1ef5675a55b0bed606feeec47a81e7db326e93101a8f3a07a5013259f).
 
 2. Community_Degeneracy/Degeneracy.cpp
-   This file is used to obtain the Degeneracy value of a graph. for further information read this : https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)
+   This file is used to obtain the Degeneracy value of a graph. for further information read this [article.](https://en.wikipedia.org/wiki/Degeneracy_(graph_theory))
